@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechFest 2027</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Nunito:wght@400;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="project1.css">
+</head>
+<body>
+    <header class="topbar">
+        <a href="#" class="logo">TechFest</a>
+        <nav aria-label="Main">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#media">Gallery</a></li>
+                <li><a href="#register">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="bunting" aria-hidden="true"></div>
+        <h1>Build. Break.<br>Celebrate.</h1>
+        <p>TechFest 2027, a two-day student festival of code, robots and games.</p>
+        <a class="btn" href="#register">Register now</a>
+        <a class="btn ghost" href="#events">See events</a>
+    </section>
+
+    <main>
+        <section class="stats">
+            <p><b>2</b> days of fun</p>
+            <p><b>3</b> big events</p>
+            <p><b>0</b> entry fee</p>
+        </section>
+
+        <section id="about">
+            <h2>About the fest</h2>
+            <p>Bring your <strong>ideas</strong>, your <em>laptop</em> and your <mark>team</mark>.
+                Coffee is H<sub>2</sub>O plus hope, and our energy grows like 2<sup>n</sup>.</p>
+            <blockquote>Talk is cheap. Show me the code.<cite>Linus Torvalds</cite></blockquote>
+            <dl>
+                <dt>When</dt><dd><time datetime="2027-02-12">12 and 13 February 2027</time></dd>
+                <dt>Where</dt><dd>Main auditorium and computer labs</dd>
+            </dl>
+        </section>
+        <section id="events">
+            <h2>Events</h2>
+            <div class="cards">
+                <article class="card pink">
+                    <h3>Hackathon</h3>
+                    <p>24 hours to ship a working project.</p>
+                </article>
+                <article class="card yellow">
+                    <h3>Robo race</h3>
+                    <p>Fastest bot through the maze wins.</p>
+                </article>
+                <article class="card teal">
+                    <h3>Game arena</h3>
+                    <p>Squad up for the finals.</p>
+                </article>
+            </div>
+            <h3>How to take part</h3>
+            <ol>
+                <li>Make a team
+                    <ul>
+                        <li>2 to 4 members</li>
+                        <li>Any branch</li>
+                    </ul>
+                </li>
+                <li>Fill the form</li>
+                <li>Show up and build</li>
+            </ol>
+        </section>
+
+        <section id="schedule">
+            <h2>Schedule</h2>
+            <div class="scroll">
+                <table>
+                    <caption>Two days at a glance</caption>
+                    <thead>
+                        <tr><th>Day</th><th>10 AM</th><th>1 PM</th><th>3 PM</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th>Friday</th><td>Opening</td><td rowspan="2">Lunch</td><td>Hackathon</td></tr>
+                        <tr><th>Saturday</th><td>Robo race</td><td>Game arena</td></tr>
+                    </tbody>
+                    <tfoot>
+                        <tr><td colspan="4">Prizes are given on Saturday evening.</td></tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+        <section id="media">
+            <h2>Media</h2>
+            <div class="gallery">
+                <figure>
+                    <img src="https://picsum.photos/id/0/500/320" alt="Laptop on a desk">
+                    <figcaption>Coding zone</figcaption>
+                </figure>
+                <figure>
+                    <video src="https://www.w3schools.com/html/mov_bbb.mp4" controls></video>
+                    <figcaption>Teaser video</figcaption>
+                </figure>
+                <figure>
+                    <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=77.43,28.63,77.46,28.65" title="Venue map"></iframe>
+                    <figcaption>Find us</figcaption>
+                </figure>
+            </div>
+            <audio src="https://www.w3schools.com/html/horse.mp3" controls></audio>
+        </section>
+        <section id="register">
+            <h2>Register</h2>
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Your details</legend>
+                    <label>Name <input type="text" placeholder="Full name" required></label>
+                    <label>Email <input type="email" placeholder="you@college.edu" required></label>
+                    <label>Mobile <input type="tel" pattern="[0-9]{10}" title="Enter 10 digits"></label>
+                    <label>Date of birth <input type="date"></label>
+                    <label>Team size <input type="number" min="2" max="4" value="2"></label>
+                    <label>Event
+                        <select>
+                            <optgroup label="Technical">
+                                <option>Hackathon</option>
+                                <option>Robo race</option>
+                            </optgroup>
+                            <optgroup label="Fun">
+                                <option>Game arena</option>
+                            </optgroup>
+                        </select>
+                    </label>
+                    <label>Excitement level <input type="range"></label>
+                    <label>Team colour <input type="color" value="#ff2e88"></label>
+                    <p>Year:
+                        <label class="inline"><input type="radio" name="year" checked> First</label>
+                        <label class="inline"><input type="radio" name="year"> Second or above</label>
+                    </p>
+                    <label class="inline"><input type="checkbox" required> I will follow the rules</label>
+                    <label>Message <textarea rows="3"></textarea></label>
+                    <button type="submit" class="btn">Register</button>
+                    <button type="reset" class="btn ghost">Clear</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <section>
+            <h2>Questions</h2>
+            <details>
+                <summary>Is there an entry fee?</summary>
+                <p>No, entry is free.</p>
+            </details>
+            <details>
+                <summary>Can first years join?</summary>
+                <p>Yes, everyone is welcome.</p>
+            </details>
+            <p>Seats filled <progress value="65" max="100">65%</progress></p>
+            <p>Hype meter <meter value="0.9">90%</meter></p>
+        </section>
+    </main>
+
+    <aside class="sticker" aria-label="Offer">Free<br>entry</aside>
+
+    <footer>
+        <address>Made by <b>Aviral Agarwal</b> | 2026B01010619 | CSE 5</address>
+        <small>&copy; 2027 TechFest (student project)</small>
+    </footer>
+</body>
+</html>

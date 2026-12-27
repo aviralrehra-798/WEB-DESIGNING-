@@ -1,0 +1,117 @@
+:root {
+    --indigo: #2b1a6b;
+    --pink: #ff2e88;
+    --yellow: #ffc20e;
+    --teal: #00c2b2;
+    --paper: #fff8ff;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body { font-family: "Nunito", sans-serif; background: var(--paper); color: var(--indigo); line-height: 1.7; }
+h1, h2, h3, .logo { font-family: "Bungee", sans-serif; font-weight: 400; line-height: 1.2; }
+h2 { font-size: 2rem; margin-bottom: 1rem; }
+h2::after { content: ""; display: block; width: 90px; height: 8px; border-radius: 8px;
+    background: linear-gradient(90deg, var(--pink), var(--yellow), var(--teal)); }
+
+.topbar { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap;
+    justify-content: space-between; align-items: center; padding: 0.8rem 5%; background: var(--indigo); }
+.logo { color: var(--yellow); font-size: 1.4rem; text-decoration: none; }
+nav ul { display: flex; flex-wrap: wrap; gap: 0.4rem; list-style: none; }
+nav a { color: white; text-decoration: none; padding: 0.3rem 0.8rem; border-radius: 20px; transition: 0.3s; }
+nav a:hover, nav a:focus-visible { background: var(--pink); }
+
+.hero { position: relative; text-align: center; color: white; padding: 6rem 5% 8rem;
+    background: linear-gradient(135deg, var(--indigo), #7b2ff7, var(--pink), #ff7a18);
+    background-size: 300% 300%; animation: flow 12s ease infinite;
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 50% 100%, 0 90%); }
+.hero h1 { font-size: clamp(2.4rem, 8vw, 5.5rem); text-shadow: 5px 5px 0 var(--indigo); }
+.hero p { font-size: 1.2rem; margin: 1rem 0 1.5rem; }
+.bunting { position: absolute; top: 0; left: 0; width: 100%; height: 40px;
+    background: conic-gradient(from 150deg at 50% 100%, var(--yellow) 60deg, transparent 0) 0 0 / 50px 40px;
+    transform: scaleY(-1); }
+@keyframes flow { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+
+.btn { display: inline-block; border: 3px solid var(--indigo); border-radius: 40px; padding: 0.6rem 1.6rem;
+    margin-right: 0.5rem; background: var(--yellow); color: var(--indigo); font: 800 1rem "Nunito", sans-serif;
+    text-decoration: none; cursor: pointer; box-shadow: 4px 4px 0 var(--indigo); transition: 0.2s; }
+.btn:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--indigo); }
+.btn:active { transform: translate(4px, 4px); box-shadow: none; }
+.ghost { background: white; }
+
+main { max-width: 1000px; margin: auto; padding: 0 5%; }
+section[id] { scroll-margin-top: 10px; }
+main section { padding: 3rem 0; }
+ol, ul { padding-left: 1.4rem; }
+li::marker { color: var(--pink); font-weight: 800; }
+mark { background: var(--yellow); padding: 0 4px; }
+blockquote { margin: 1.5rem 0; padding: 1rem 1.5rem; border-left: 10px solid var(--teal); background: #e3fbf8; }
+cite { display: block; font-size: 0.9rem; }
+dl { display: grid; grid-template-columns: auto 1fr; gap: 0.3rem 1.5rem; }
+dt { font-weight: 800; color: var(--pink); }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; margin-bottom: 2rem; }
+.card { padding: 1.5rem; border: 3px solid var(--indigo); border-radius: 24px 4px; transition: transform 0.3s; }
+.card:hover { transform: rotate(-3deg) scale(1.04); }
+.pink { background: var(--pink); color: white; }
+.yellow { background: var(--yellow); }
+.teal { background: var(--teal); }
+
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: center; background: white; }
+caption { font-weight: 800; padding: 0.5rem; }
+th, td { border: 2px solid var(--indigo); padding: 0.7rem; }
+thead th { background: var(--indigo); color: white; }
+tbody tr:nth-child(odd) { background: #ffe3f0; }
+tbody td:hover { background: var(--yellow); }
+tfoot { background: var(--teal); }
+
+.gallery { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1rem; }
+figure { flex: 1 1 260px; }
+figure img, figure video, figure iframe { width: 100%; height: 200px; object-fit: cover;
+    border: 4px solid var(--pink); border-radius: 16px; }
+figure img { filter: saturate(1.4); }
+figcaption { text-align: center; font-weight: 800; }
+
+fieldset { border: 4px dashed var(--pink); border-radius: 20px; padding: 1.5rem; background: white; }
+legend { font-family: "Bungee", sans-serif; padding: 0 0.5rem; }
+label { display: block; margin-bottom: 0.8rem; font-weight: 800; }
+label.inline { display: inline-block; margin-right: 1rem; }
+input:not([type="radio"], [type="checkbox"], [type="range"], [type="color"]), select, textarea {
+    display: block; width: 100%; padding: 0.6rem; font: inherit; border: 2px solid #c9b8ff; border-radius: 10px; }
+input:focus, textarea:focus, select:focus { outline: 3px solid var(--teal); }
+input[type="range"] { display: block; width: 100%; accent-color: var(--pink); }
+textarea { resize: vertical; }
+
+details { background: white; border-left: 8px solid var(--yellow); padding: 0.8rem 1rem; margin-bottom: 0.8rem; }
+summary { cursor: pointer; font-weight: 800; }
+details[open] { border-color: var(--teal); }
+progress { accent-color: var(--pink); }
+
+.sticker { position: fixed; right: 16px; bottom: 16px; width: 80px; height: 80px; display: grid;
+    place-content: center; text-align: center; border-radius: 50%; background: var(--yellow);
+    border: 3px dashed var(--indigo); font-weight: 800; line-height: 1.1; animation: spin 10s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+footer { background: var(--indigo); color: white; text-align: center; padding: 2rem 1rem 7rem; }
+address { font-style: normal; }
+
+@media (max-width: 600px) {
+    .topbar { justify-content: center; }
+    nav a { padding: 0.2rem 0.5rem; }
+    .sticker { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+    html { scroll-behavior: auto; }
+}
+
+/* Multi-page layout */
+body { display: flex; flex-direction: column; min-height: 100vh; }
+main { width: 100%; flex: 1; }
+nav a[aria-current="page"] { background: var(--yellow); color: var(--indigo); font-weight: 800; }
+.hero.small { padding: 4rem 5% 5rem; }
+.hero.small h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; text-align: center; }
+.stats p { padding: 1rem; border: 3px solid var(--indigo); border-radius: 20px;
+    background: white; box-shadow: 6px 6px 0 var(--teal); font-weight: 800; }
+.stats b { display: block; font: 2.5rem "Bungee", sans-serif; color: var(--pink); }
